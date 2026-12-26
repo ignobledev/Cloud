@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body { background: #f5f8ff; color: #172554; padding: 0.5rem; }
+h1 { font-size: 1.5rem; font-weight: 700; }
+h2 { font-weight: 600; }
+a { color: #1d4ed8; text-decoration: underline; }
+.card { background: white; border-radius: 0.75rem; padding: 1rem; box-shadow: 0 1px 6px #1e3a8a1a; }
+input, select { display: block; width: 100%; border: 1px solid #bfdbfe; border-radius: 0.4rem; padding: 0.4rem; }
+button { background: #1d4ed8; color: white; border-radius: 0.4rem; padding: 0.3rem 0.8rem; cursor: pointer; }
